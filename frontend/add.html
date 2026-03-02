@@ -1,0 +1,79 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Add Student</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/assets/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="navbar">
+    <a href="/dashboard.html">Home</a>
+    <a href="/students.html">Students</a>
+    <a href="/analysis.html">Analysis</a>
+    <a style="float:right;" href="#" id="logoutBtn">Logout</a>
+  </div>
+
+  <div class="container" style="max-width:600px;">
+    <h3 class="header-title">Add New Student</h3>
+    <form id="f">
+
+      <div class="mb-2"><label>ID</label><input id="id" class="form-control"></div>
+      <div class="mb-2"><label>Name</label><input id="name" class="form-control"></div>
+
+      <div class="mb-2"><label>Python</label><input id="m0" type="number" class="form-control"></div>
+      <div class="mb-2"><label>Java</label><input id="m1" type="number" class="form-control"></div>
+      <div class="mb-2"><label>MongoDB</label><input id="m2" type="number" class="form-control"></div>
+      <div class="mb-2"><label>Maths</label><input id="m3" type="number" class="form-control"></div>
+      <div class="mb-2"><label>Science</label><input id="m4" type="number" class="form-control"></div>
+
+      <button class="btn btn-success">Save</button>
+    </form>
+  </div>
+
+<script>
+const token = localStorage.getItem('token');
+if(!token){
+  window.location='/';
+}
+
+document.getElementById('logoutBtn').onclick = ()=>{
+  localStorage.removeItem('token');
+  window.location='/';
+};
+
+document.getElementById('f').addEventListener('submit', async (e)=>{
+  e.preventDefault();
+
+  const body = {
+    id: document.getElementById('id').value,
+    name: document.getElementById('name').value,
+    marks: [
+      Number(document.getElementById('m0').value || 0),
+      Number(document.getElementById('m1').value || 0),
+      Number(document.getElementById('m2').value || 0),
+      Number(document.getElementById('m3').value || 0),
+      Number(document.getElementById('m4').value || 0)
+    ]
+  };
+
+  const res = await fetch('/api/students',{
+    method:'POST',
+    headers:{ 'Content-Type':'application/json', Authorization:'Bearer '+token },
+    body: JSON.stringify(body)
+  });
+
+  if(!res.ok){
+    let e = await res.text();
+    alert("Failed to save: " + e);
+    return;
+  }
+
+  alert("Student Added Successfully!");
+  window.location='/students.html';
+});
+</script>
+
+</body>
+</html>

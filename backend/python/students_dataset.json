@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "S001",
+    "name": "Raj Reddy",
+    "semester": "Sem2",
+    "python": 92,
+    "java": 40,
+    "mongodb": 59,
+    "maths": 84,
+    "science": 67,
+    "marks": [
+      92,
+      40,
+      59,
+      84,
+      67
+    ]
+  },
+  {
+    "id": "S002",
+    "name": "Vikram Chaudhary",
+    "semester": "Sem1",
+    "python": 64,
+    "java": 50,
+    "mongodb": 81,
+    "maths": 70,
+    "science": 32,
+    "marks": [
+      64,
+      50,
+      81,
+      70,
+      32
+    ]
+  },
+  {
+    "id": "S003",
+    "name": "Rahul Bose",
+    "semester": "Sem2",
+    "python": 65,
+    "java": 44,
+    "mongodb": 30,
+    "maths": 60,
+    "science": 83,
+    "marks": [
+      65,
+      44,
+      30,
+      60,
+      83
+    ]
+  },
+  {
+    "id": "S004",
+    "name": "Ritu Chopra",
+    "semester": "Sem1",
+    "python": 67,
+    "java": 59,
+    "mongodb": 75,
+    "maths": 59,
+    "science": 60,
+    "marks": [
+      67,
+      59,
+      75,
+      59,
+      60
+    ]
+  },
+  {
+    "id": "S005",
+    "name": "Kiran Chopra",
+    "semester": "Sem4",
+    "python": 84,
+    "java": 35,
+    "mongodb": 100,
+    "maths": 64,
+    "science": 33,
+    "marks": [
+      84,
+      35,
+      100,
+      64,
+      33
+    ]
+  },
+  {
+    "id": "S006",
+    "name": "Divya Joshi",
+    "semester": "Sem6",
+    "python": 76,
+    "java": 54,
+    "mongodb": 41,
+    "maths": 75,
+    "science": 73,
+    "marks": [
+      76,
+      54,
+      41,
+      75,
+      73
+    ]
+  },
+  {
+    "id": "S007",
+    "name": "Divya Chopra",
+    "semester": "Sem4",
+    "python": 68,
+    "java": 64,
+    "mongodb": 33,
+    "maths": 39,
+    "science": 78,
+    "marks": [
+      68,
+      64,
+      33,
+      39,
+      78
+    ]
+  },
+  {
+    "id": "S008",
+    "name": "Manish Patel",
+    "semester": "Sem2",
+    "python": 48,
+    "java": 82,
+    "mongodb": 81,
+    "maths": 60,
+    "science": 75,
+    "marks": [
+      48,
+      82,
+      81,
+      60,
+      75
+    ]
+  },
+  {
+    "id": "S009",
+    "name": "Vikram Chaudhary",
+    "semester": "Sem2",
+    "python": 59,
+    "java": 89,
+    "mongodb": 89,
+    "maths": 61,
+    "science": 78,
+    "marks": [
+      59,
+      89,
+      89,
+      61,
+      78
+    ]
+  },
+  {
+    "id": "S010",
+    "name": "Anjali Kumar",
+    "semester": "Sem6",
+    "python": 90,
+    "java": 94,
+    "mongodb": 45,
+    "maths": 72,
+    "science": 62,
+    "marks": [
+      90,
+      94,
+      45,
+      72,
+      62
+    ]
+  },
+  {
+    "id": "S011",
+    "name": "Sneha Iyer",
+    "semester": "Sem2",
+    "python": 49,
+    "java": 86,
+    "mongodb": 66,
+    "maths": 73,
+    "science": 40,
+    "marks": [
+      49,
+      86,
+      66,
+      73,
+      40
+    ]
+  },
+  {
+    "id": "S012",
+    "name": "Aisha Malhotra",
+    "semester": "Sem1",
+    "python": 86,
+    "java": 89,
+    "mongodb": 54,
+    "maths": 70,
+    "science": 79,
+    "marks": [
+      86,
+      89,
+      54,
+      70,
+      79
+    ]
+  },
+  {
+    "id": "S013",
+    "name": "Kiran Joshi",
+    "semester": "Sem3",
+    "python": 92,
+    "java": 85,
+    "mongodb": 97,
+    "maths": 95,
+    "science": 79,
+    "marks": [
+      92,
+      85,
+      97,
+      95,
+      79
+    ]
+  },
+  {
+    "id": "S014",
+    "name": "Rahul Malhotra",
+    "semester": "Sem6",
+    "python": 51,
+    "java": 78,
+    "mongodb": 36,
+    "maths": 63,
+    "science": 78,
+    "marks": [
+      51,
+      78,
+      36,
+      63,
+      78
+    ]
+  },
+  {
+    "id": "S015",
+    "name": "Rohit Joshi",
+    "semester": "Sem5",
+    "python": 59,
+    "java": 47,
+    "mongodb": 30,
+    "maths": 46,
+    "science": 89,
+    "marks": [
+      59,
+      47,
+      30,
+      46,
+      89
+    ]
+  },
+  {
+    "id": "S016",
+    "name": "Deepak Saxena",
+    "semester": "Sem3",
+    "python": 77,
+    "java": 90,
+    "mongodb": 80,
+    "maths": 37,
+    "science": 98,
+    "marks": [
+      77,
+      90,
+      80,
+      37,
+      98
+    ]
+  },
+  {
+    "id": "S017",
+    "name": "Anjali Singh",
+    "semester": "Sem6",
+    "python": 100,
+    "java": 47,
+    "mongodb": 42,
+    "maths": 80,
+    "science": 81,
+    "marks": [
+      100,
+      47,
+      42,
+      80,
+      81
+    ]
+  },
+  {
+    "id": "S018",
+    "name": "Anjali Iyer",
+    "semester": "Sem3",
+    "python": 39,
+    "java": 32,
+    "mongodb": 51,
+    "maths": 93,
+    "science": 46,
+    "marks": [
+      39,
+      32,
+      51,
+      93,
+      46
+    ]
+  },
+  {
+    "id": "S019",
+    "name": "Aisha Chaudhary",
+    "semester": "Sem6",
+    "python": 71,
+    "java": 48,
+    "mongodb": 100,
+    "maths": 84,
+    "science": 52,
+    "marks": [
+      71,
+      48,
+      100,
+      84,
+      52
+    ]
+  },
+  {
+    "id": "S020",
+    "name": "Ritu Gupta",
+    "semester": "Sem6",
+    "python": 86,
+    "java": 47,
+    "mongodb": 77,
+    "maths": 39,
+    "science": 70,
+    "marks": [
+      86,
+      47,
+      77,
+      39,
+      70
+    ]
+  },
+  {
+    "id": "S021",
+    "name": "Simran Reddy",
+    "semester": "Sem1",
+    "python": 68,
+    "java": 47,
+    "mongodb": 86,
+    "maths": 100,
+    "science": 66,
+    "marks": [
+      68,
+      47,
+      86,
+      100,
+      66
+    ]
+  },
+  {
+    "id": "S022",
+    "name": "Akhilesh Agrawal",
+    "semester": "Sem6",
+    "python": 92,
+    "java": 83,
+    "mongodb": 87,
+    "maths": 58,
+    "science": 51,
+    "marks": [
+      92,
+      83,
+      87,
+      58,
+      51
+    ]
+  },
+  {
+    "id": "S023",
+    "name": "Rahul Desai",
+    "semester": "Sem4",
+    "python": 76,
+    "java": 56,
+    "mongodb": 60,
+    "maths": 32,
+    "science": 52,
+    "marks": [
+      76,
+      56,
+      60,
+      32,
+      52
+    ]
+  },
+  {
+    "id": "S024",
+    "name": "Rahul Iyer",
+    "semester": "Sem4",
+    "python": 58,
+    "java": 39,
+    "mongodb": 68,
+    "maths": 61,
+    "science": 85,
+    "marks": [
+      58,
+      39,
+      68,
+      61,
+      85
+    ]
+  },
+  {
+    "id": "S025",
+    "name": "Amit Joshi",
+    "semester": "Sem4",
+    "python": 96,
+    "java": 71,
+    "mongodb": 77,
+    "maths": 57,
+    "science": 97,
+    "marks": [
+      96,
+      71,
+      77,
+      57,
+      97
+    ]
+  },
+  {
+    "id": "S026",
+    "name": "Neha Singh",
+    "semester": "Sem5",
+    "python": 32,
+    "java": 79,
+    "mongodb": 88,
+    "maths": 94,
+    "science": 99,
+    "marks": [
+      32,
+      79,
+      88,
+      94,
+      99
+    ]
+  },
+  {
+    "id": "S027",
+    "name": "Neha Malhotra",
+    "semester": "Sem4",
+    "python": 68,
+    "java": 72,
+    "mongodb": 45,
+    "maths": 57,
+    "science": 78,
+    "marks": [
+      68,
+      72,
+      45,
+      57,
+      78
+    ]
+  },
+  {
+    "id": "S028",
+    "name": "Priya Chaudhary",
+    "semester": "Sem1",
+    "python": 85,
+    "java": 52,
+    "mongodb": 84,
+    "maths": 31,
+    "science": 99,
+    "marks": [
+      85,
+      52,
+      84,
+      31,
+      99
+    ]
+  },
+  {
+    "id": "S029",
+    "name": "Vikram Khan",
+    "semester": "Sem2",
+    "python": 70,
+    "java": 87,
+    "mongodb": 71,
+    "maths": 89,
+    "science": 91,
+    "marks": [
+      70,
+      87,
+      71,
+      89,
+      91
+    ]
+  },
+  {
+    "id": "S030",
+    "name": "Ritu Khan",
+    "semester": "Sem1",
+    "python": 36,
+    "java": 48,
+    "mongodb": 42,
+    "maths": 61,
+    "science": 62,
+    "marks": [
+      36,
+      48,
+      42,
+      61,
+      62
+    ]
+  },
+  {
+    "id": "S031",
+    "name": "Vikram Patel",
+    "semester": "Sem4",
+    "python": 76,
+    "java": 47,
+    "mongodb": 100,
+    "maths": 63,
+    "science": 35,
+    "marks": [
+      76,
+      47,
+      100,
+      63,
+      35
+    ]
+  },
+  {
+    "id": "S032",
+    "name": "Amit Verma",
+    "semester": "Sem6",
+    "python": 64,
+    "java": 82,
+    "mongodb": 32,
+    "maths": 55,
+    "science": 89,
+    "marks": [
+      64,
+      82,
+      32,
+      55,
+      89
+    ]
+  },
+  {
+    "id": "S033",
+    "name": "Rohit Mehta",
+    "semester": "Sem5",
+    "python": 65,
+    "java": 41,
+    "mongodb": 63,
+    "maths": 61,
+    "science": 77,
+    "marks": [
+      65,
+      41,
+      63,
+      61,
+      77
+    ]
+  },
+  {
+    "id": "S034",
+    "name": "Pooja Malhotra",
+    "semester": "Sem5",
+    "python": 50,
+    "java": 76,
+    "mongodb": 87,
+    "maths": 42,
+    "science": 62,
+    "marks": [
+      50,
+      76,
+      87,
+      42,
+      62
+    ]
+  },
+  {
+    "id": "S035",
+    "name": "Rohit Chaudhary",
+    "semester": "Sem6",
+    "python": 52,
+    "java": 86,
+    "mongodb": 75,
+    "maths": 93,
+    "science": 91,
+    "marks": [
+      52,
+      86,
+      75,
+      93,
+      91
+    ]
+  },
+  {
+    "id": "S036",
+    "name": "Aisha Malhotra",
+    "semester": "Sem5",
+    "python": 71,
+    "java": 90,
+    "mongodb": 94,
+    "maths": 37,
+    "science": 67,
+    "marks": [
+      71,
+      90,
+      94,
+      37,
+      67
+    ]
+  },
+  {
+    "id": "S037",
+    "name": "Raj Desai",
+    "semester": "Sem3",
+    "python": 60,
+    "java": 98,
+    "mongodb": 89,
+    "maths": 96,
+    "science": 64,
+    "marks": [
+      60,
+      98,
+      89,
+      96,
+      64
+    ]
+  },
+  {
+    "id": "S038",
+    "name": "Manish Bose",
+    "semester": "Sem4",
+    "python": 66,
+    "java": 99,
+    "mongodb": 85,
+    "maths": 63,
+    "science": 59,
+    "marks": [
+      66,
+      99,
+      85,
+      63,
+      59
+    ]
+  },
+  {
+    "id": "S039",
+    "name": "Anjali Sharma",
+    "semester": "Sem3",
+    "python": 91,
+    "java": 93,
+    "mongodb": 93,
+    "maths": 89,
+    "science": 80,
+    "marks": [
+      91,
+      93,
+      93,
+      89,
+      80
+    ]
+  },
+  {
+    "id": "S040",
+    "name": "Neha Agrawal",
+    "semester": "Sem5",
+    "python": 40,
+    "java": 72,
+    "mongodb": 72,
+    "maths": 57,
+    "science": 97,
+    "marks": [
+      40,
+      72,
+      72,
+      57,
+      97
+    ]
+  },
+  {
+    "id": "S041",
+    "name": "Sneha Chopra",
+    "semester": "Sem4",
+    "python": 45,
+    "java": 79,
+    "mongodb": 62,
+    "maths": 36,
+    "science": 74,
+    "marks": [
+      45,
+      79,
+      62,
+      36,
+      74
+    ]
+  },
+  {
+    "id": "S042",
+    "name": "Akhilesh Singh",
+    "semester": "Sem1",
+    "python": 100,
+    "java": 38,
+    "mongodb": 72,
+    "maths": 92,
+    "science": 47,
+    "marks": [
+      100,
+      38,
+      72,
+      92,
+      47
+    ]
+  },
+  {
+    "id": "S043",
+    "name": "Deepak Bhandari",
+    "semester": "Sem3",
+    "python": 30,
+    "java": 71,
+    "mongodb": 52,
+    "maths": 76,
+    "science": 43,
+    "marks": [
+      30,
+      71,
+      52,
+      76,
+      43
+    ]
+  },
+  {
+    "id": "S044",
+    "name": "Aisha Gupta",
+    "semester": "Sem2",
+    "python": 96,
+    "java": 60,
+    "mongodb": 52,
+    "maths": 63,
+    "science": 31,
+    "marks": [
+      96,
+      60,
+      52,
+      63,
+      31
+    ]
+  },
+  {
+    "id": "S045",
+    "name": "Aisha Mehta",
+    "semester": "Sem2",
+    "python": 50,
+    "java": 59,
+    "mongodb": 100,
+    "maths": 90,
+    "science": 99,
+    "marks": [
+      50,
+      59,
+      100,
+      90,
+      99
+    ]
+  },
+  {
+    "id": "S046",
+    "name": "Ritu Chaudhary",
+    "semester": "Sem6",
+    "python": 45,
+    "java": 94,
+    "mongodb": 71,
+    "maths": 66,
+    "science": 69,
+    "marks": [
+      45,
+      94,
+      71,
+      66,
+      69
+    ]
+  },
+  {
+    "id": "S047",
+    "name": "Anjali Sharma",
+    "semester": "Sem4",
+    "python": 44,
+    "java": 72,
+    "mongodb": 93,
+    "maths": 75,
+    "science": 72,
+    "marks": [
+      44,
+      72,
+      93,
+      75,
+      72
+    ]
+  },
+  {
+    "id": "S048",
+    "name": "Rohit Bhandari",
+    "semester": "Sem5",
+    "python": 54,
+    "java": 84,
+    "mongodb": 51,
+    "maths": 60,
+    "science": 96,
+    "marks": [
+      54,
+      84,
+      51,
+      60,
+      96
+    ]
+  },
+  {
+    "id": "S049",
+    "name": "Akhilesh Malhotra",
+    "semester": "Sem4",
+    "python": 69,
+    "java": 59,
+    "mongodb": 50,
+    "maths": 32,
+    "science": 36,
+    "marks": [
+      69,
+      59,
+      50,
+      32,
+      36
+    ]
+  },
+  {
+    "id": "S050",
+    "name": "Sneha Bose",
+    "semester": "Sem4",
+    "python": 39,
+    "java": 97,
+    "mongodb": 45,
+    "maths": 58,
+    "science": 74,
+    "marks": [
+      39,
+      97,
+      45,
+      58,
+      74
+    ]
+  },
+  {
+    "id": "S051",
+    "name": "Deepak Chaudhary",
+    "semester": "Sem6",
+    "python": 74,
+    "java": 94,
+    "mongodb": 52,
+    "maths": 56,
+    "science": 75,
+    "marks": [
+      74,
+      94,
+      52,
+      56,
+      75
+    ]
+  },
+  {
+    "id": "S052",
+    "name": "Anjali Chopra",
+    "semester": "Sem4",
+    "python": 90,
+    "java": 37,
+    "mongodb": 86,
+    "maths": 87,
+    "science": 82,
+    "marks": [
+      90,
+      37,
+      86,
+      87,
+      82
+    ]
+  },
+  {
+    "id": "S053",
+    "name": "Kiran Joshi",
+    "semester": "Sem3",
+    "python": 90,
+    "java": 62,
+    "mongodb": 72,
+    "maths": 42,
+    "science": 99,
+    "marks": [
+      90,
+      62,
+      72,
+      42,
+      99
+    ]
+  },
+  {
+    "id": "S054",
+    "name": "Kiran Nair",
+    "semester": "Sem2",
+    "python": 54,
+    "java": 55,
+    "mongodb": 63,
+    "maths": 45,
+    "science": 48,
+    "marks": [
+      54,
+      55,
+      63,
+      45,
+      48
+    ]
+  },
+  {
+    "id": "S055",
+    "name": "Anjali Verma",
+    "semester": "Sem5",
+    "python": 91,
+    "java": 37,
+    "mongodb": 74,
+    "maths": 39,
+    "science": 83,
+    "marks": [
+      91,
+      37,
+      74,
+      39,
+      83
+    ]
+  },
+  {
+    "id": "S056",
+    "name": "Amit Singh",
+    "semester": "Sem4",
+    "python": 86,
+    "java": 35,
+    "mongodb": 56,
+    "maths": 63,
+    "science": 82,
+    "marks": [
+      86,
+      35,
+      56,
+      63,
+      82
+    ]
+  },
+  {
+    "id": "S057",
+    "name": "Rahul Desai",
+    "semester": "Sem2",
+    "python": 73,
+    "java": 82,
+    "mongodb": 76,
+    "maths": 67,
+    "science": 97,
+    "marks": [
+      73,
+      82,
+      76,
+      67,
+      97
+    ]
+  },
+  {
+    "id": "S058",
+    "name": "Aisha Gupta",
+    "semester": "Sem5",
+    "python": 57,
+    "java": 44,
+    "mongodb": 53,
+    "maths": 48,
+    "science": 47,
+    "marks": [
+      57,
+      44,
+      53,
+      48,
+      47
+    ]
+  },
+  {
+    "id": "S059",
+    "name": "Rahul Sharma",
+    "semester": "Sem6",
+    "python": 86,
+    "java": 90,
+    "mongodb": 38,
+    "maths": 52,
+    "science": 86,
+    "marks": [
+      86,
+      90,
+      38,
+      52,
+      86
+    ]
+  },
+  {
+    "id": "S060",
+    "name": "Divya Saxena",
+    "semester": "Sem1",
+    "python": 62,
+    "java": 76,
+    "mongodb": 82,
+    "maths": 41,
+    "science": 48,
+    "marks": [
+      62,
+      76,
+      82,
+      41,
+      48
+    ]
+  },
+  {
+    "id": "S061",
+    "name": "Neha Chaudhary",
+    "semester": "Sem4",
+    "python": 76,
+    "java": 74,
+    "mongodb": 81,
+    "maths": 81,
+    "science": 70,
+    "marks": [
+      76,
+      74,
+      81,
+      81,
+      70
+    ]
+  },
+  {
+    "id": "S062",
+    "name": "Aisha Verma",
+    "semester": "Sem1",
+    "python": 71,
+    "java": 30,
+    "mongodb": 89,
+    "maths": 99,
+    "science": 87,
+    "marks": [
+      71,
+      30,
+      89,
+      99,
+      87
+    ]
+  },
+  {
+    "id": "S063",
+    "name": "Simran Joshi",
+    "semester": "Sem5",
+    "python": 48,
+    "java": 96,
+    "mongodb": 30,
+    "maths": 51,
+    "science": 38,
+    "marks": [
+      48,
+      96,
+      30,
+      51,
+      38
+    ]
+  },
+  {
+    "id": "S064",
+    "name": "Simran Desai",
+    "semester": "Sem1",
+    "python": 60,
+    "java": 35,
+    "mongodb": 33,
+    "maths": 84,
+    "science": 77,
+    "marks": [
+      60,
+      35,
+      33,
+      84,
+      77
+    ]
+  },
+  {
+    "id": "S065",
+    "name": "Anjali Malhotra",
+    "semester": "Sem2",
+    "python": 90,
+    "java": 36,
+    "mongodb": 60,
+    "maths": 47,
+    "science": 60,
+    "marks": [
+      90,
+      36,
+      60,
+      47,
+      60
+    ]
+  },
+  {
+    "id": "S066",
+    "name": "Karan Mehta",
+    "semester": "Sem4",
+    "python": 71,
+    "java": 72,
+    "mongodb": 50,
+    "maths": 82,
+    "science": 71,
+    "marks": [
+      71,
+      72,
+      50,
+      82,
+      71
+    ]
+  },
+  {
+    "id": "S067",
+    "name": "Anjali Reddy",
+    "semester": "Sem5",
+    "python": 69,
+    "java": 88,
+    "mongodb": 32,
+    "maths": 36,
+    "science": 69,
+    "marks": [
+      69,
+      88,
+      32,
+      36,
+      69
+    ]
+  },
+  {
+    "id": "S068",
+    "name": "Priya Nair",
+    "semester": "Sem2",
+    "python": 77,
+    "java": 88,
+    "mongodb": 42,
+    "maths": 51,
+    "science": 90,
+    "marks": [
+      77,
+      88,
+      42,
+      51,
+      90
+    ]
+  },
+  {
+    "id": "S069",
+    "name": "Amit Iyer",
+    "semester": "Sem4",
+    "python": 96,
+    "java": 94,
+    "mongodb": 95,
+    "maths": 49,
+    "science": 54,
+    "marks": [
+      96,
+      94,
+      95,
+      49,
+      54
+    ]
+  },
+  {
+    "id": "S070",
+    "name": "Divya Desai",
+    "semester": "Sem1",
+    "python": 80,
+    "java": 41,
+    "mongodb": 58,
+    "maths": 58,
+    "science": 96,
+    "marks": [
+      80,
+      41,
+      58,
+      58,
+      96
+    ]
+  },
+  {
+    "id": "S071",
+    "name": "Rahul Nair",
+    "semester": "Sem1",
+    "python": 42,
+    "java": 94,
+    "mongodb": 56,
+    "maths": 38,
+    "science": 76,
+    "marks": [
+      42,
+      94,
+      56,
+      38,
+      76
+    ]
+  },
+  {
+    "id": "S072",
+    "name": "Suman Kumar",
+    "semester": "Sem3",
+    "python": 94,
+    "java": 98,
+    "mongodb": 84,
+    "maths": 37,
+    "science": 96,
+    "marks": [
+      94,
+      98,
+      84,
+      37,
+      96
+    ]
+  },
+  {
+    "id": "S073",
+    "name": "Karan Singh",
+    "semester": "Sem3",
+    "python": 49,
+    "java": 91,
+    "mongodb": 61,
+    "maths": 94,
+    "science": 43,
+    "marks": [
+      49,
+      91,
+      61,
+      94,
+      43
+    ]
+  },
+  {
+    "id": "S074",
+    "name": "Neha Bhandari",
+    "semester": "Sem5",
+    "python": 85,
+    "java": 40,
+    "mongodb": 52,
+    "maths": 45,
+    "science": 82,
+    "marks": [
+      85,
+      40,
+      52,
+      45,
+      82
+    ]
+  },
+  {
+    "id": "S075",
+    "name": "Suman Verma",
+    "semester": "Sem6",
+    "python": 93,
+    "java": 58,
+    "mongodb": 86,
+    "maths": 78,
+    "science": 55,
+    "marks": [
+      93,
+      58,
+      86,
+      78,
+      55
+    ]
+  },
+  {
+    "id": "S076",
+    "name": "Rohit Sharma",
+    "semester": "Sem3",
+    "python": 74,
+    "java": 96,
+    "mongodb": 83,
+    "maths": 60,
+    "science": 92,
+    "marks": [
+      74,
+      96,
+      83,
+      60,
+      92
+    ]
+  },
+  {
+    "id": "S077",
+    "name": "Rohit Chopra",
+    "semester": "Sem5",
+    "python": 46,
+    "java": 32,
+    "mongodb": 31,
+    "maths": 69,
+    "science": 91,
+    "marks": [
+      46,
+      32,
+      31,
+      69,
+      91
+    ]
+  },
+  {
+    "id": "S078",
+    "name": "Akhilesh Mehta",
+    "semester": "Sem2",
+    "python": 91,
+    "java": 44,
+    "mongodb": 60,
+    "maths": 98,
+    "science": 67,
+    "marks": [
+      91,
+      44,
+      60,
+      98,
+      67
+    ]
+  },
+  {
+    "id": "S079",
+    "name": "Anjali Iyer",
+    "semester": "Sem4",
+    "python": 55,
+    "java": 43,
+    "mongodb": 67,
+    "maths": 72,
+    "science": 93,
+    "marks": [
+      55,
+      43,
+      67,
+      72,
+      93
+    ]
+  },
+  {
+    "id": "S080",
+    "name": "Simran Saxena",
+    "semester": "Sem5",
+    "python": 41,
+    "java": 33,
+    "mongodb": 59,
+    "maths": 95,
+    "science": 53,
+    "marks": [
+      41,
+      33,
+      59,
+      95,
+      53
+    ]
+  },
+  {
+    "id": "S081",
+    "name": "Aisha Bose",
+    "semester": "Sem6",
+    "python": 41,
+    "java": 34,
+    "mongodb": 65,
+    "maths": 68,
+    "science": 70,
+    "marks": [
+      41,
+      34,
+      65,
+      68,
+      70
+    ]
+  },
+  {
+    "id": "S082",
+    "name": "Manish Bhandari",
+    "semester": "Sem2",
+    "python": 87,
+    "java": 41,
+    "mongodb": 54,
+    "maths": 93,
+    "science": 90,
+    "marks": [
+      87,
+      41,
+      54,
+      93,
+      90
+    ]
+  },
+  {
+    "id": "S083",
+    "name": "Priya Nair",
+    "semester": "Sem4",
+    "python": 87,
+    "java": 59,
+    "mongodb": 85,
+    "maths": 89,
+    "science": 70,
+    "marks": [
+      87,
+      59,
+      85,
+      89,
+      70
+    ]
+  },
+  {
+    "id": "S084",
+    "name": "Neha Malhotra",
+    "semester": "Sem2",
+    "python": 68,
+    "java": 56,
+    "mongodb": 91,
+    "maths": 39,
+    "science": 86,
+    "marks": [
+      68,
+      56,
+      91,
+      39,
+      86
+    ]
+  },
+  {
+    "id": "S085",
+    "name": "Karan Desai",
+    "semester": "Sem6",
+    "python": 95,
+    "java": 70,
+    "mongodb": 87,
+    "maths": 63,
+    "science": 31,
+    "marks": [
+      95,
+      70,
+      87,
+      63,
+      31
+    ]
+  },
+  {
+    "id": "S086",
+    "name": "Sneha Gupta",
+    "semester": "Sem3",
+    "python": 78,
+    "java": 71,
+    "mongodb": 99,
+    "maths": 40,
+    "science": 54,
+    "marks": [
+      78,
+      71,
+      99,
+      40,
+      54
+    ]
+  },
+  {
+    "id": "S087",
+    "name": "Karan Agrawal",
+    "semester": "Sem3",
+    "python": 91,
+    "java": 89,
+    "mongodb": 81,
+    "maths": 55,
+    "science": 92,
+    "marks": [
+      91,
+      89,
+      81,
+      55,
+      92
+    ]
+  },
+  {
+    "id": "S088",
+    "name": "Manish Saxena",
+    "semester": "Sem2",
+    "python": 96,
+    "java": 86,
+    "mongodb": 88,
+    "maths": 49,
+    "science": 51,
+    "marks": [
+      96,
+      86,
+      88,
+      49,
+      51
+    ]
+  },
+  {
+    "id": "S089",
+    "name": "Kiran Nair",
+    "semester": "Sem2",
+    "python": 50,
+    "java": 75,
+    "mongodb": 68,
+    "maths": 76,
+    "science": 44,
+    "marks": [
+      50,
+      75,
+      68,
+      76,
+      44
+    ]
+  },
+  {
+    "id": "S090",
+    "name": "Raj Reddy",
+    "semester": "Sem2",
+    "python": 83,
+    "java": 35,
+    "mongodb": 90,
+    "maths": 33,
+    "science": 49,
+    "marks": [
+      83,
+      35,
+      90,
+      33,
+      49
+    ]
+  },
+  {
+    "id": "S091",
+    "name": "Kiran Bose",
+    "semester": "Sem4",
+    "python": 71,
+    "java": 32,
+    "mongodb": 49,
+    "maths": 76,
+    "science": 51,
+    "marks": [
+      71,
+      32,
+      49,
+      76,
+      51
+    ]
+  },
+  {
+    "id": "S092",
+    "name": "Akhilesh Mehta",
+    "semester": "Sem6",
+    "python": 98,
+    "java": 84,
+    "mongodb": 38,
+    "maths": 45,
+    "science": 41,
+    "marks": [
+      98,
+      84,
+      38,
+      45,
+      41
+    ]
+  },
+  {
+    "id": "S093",
+    "name": "Aisha Nair",
+    "semester": "Sem6",
+    "python": 47,
+    "java": 46,
+    "mongodb": 58,
+    "maths": 34,
+    "science": 45,
+    "marks": [
+      47,
+      46,
+      58,
+      34,
+      45
+    ]
+  },
+  {
+    "id": "S094",
+    "name": "Neha Desai",
+    "semester": "Sem5",
+    "python": 40,
+    "java": 75,
+    "mongodb": 33,
+    "maths": 46,
+    "science": 64,
+    "marks": [
+      40,
+      75,
+      33,
+      46,
+      64
+    ]
+  },
+  {
+    "id": "S095",
+    "name": "Kiran Chaudhary",
+    "semester": "Sem6",
+    "python": 38,
+    "java": 93,
+    "mongodb": 67,
+    "maths": 76,
+    "science": 93,
+    "marks": [
+      38,
+      93,
+      67,
+      76,
+      93
+    ]
+  },
+  {
+    "id": "S096",
+    "name": "Manish Nair",
+    "semester": "Sem3",
+    "python": 36,
+    "java": 96,
+    "mongodb": 41,
+    "maths": 78,
+    "science": 66,
+    "marks": [
+      36,
+      96,
+      41,
+      78,
+      66
+    ]
+  },
+  {
+    "id": "S097",
+    "name": "Vikram Verma",
+    "semester": "Sem1",
+    "python": 87,
+    "java": 54,
+    "mongodb": 50,
+    "maths": 78,
+    "science": 100,
+    "marks": [
+      87,
+      54,
+      50,
+      78,
+      100
+    ]
+  },
+  {
+    "id": "S098",
+    "name": "Raj Nair",
+    "semester": "Sem2",
+    "python": 47,
+    "java": 99,
+    "mongodb": 53,
+    "maths": 39,
+    "science": 53,
+    "marks": [
+      47,
+      99,
+      53,
+      39,
+      53
+    ]
+  },
+  {
+    "id": "S099",
+    "name": "Amit Saxena",
+    "semester": "Sem2",
+    "python": 71,
+    "java": 77,
+    "mongodb": 80,
+    "maths": 95,
+    "science": 59,
+    "marks": [
+      71,
+      77,
+      80,
+      95,
+      59
+    ]
+  },
+  {
+    "id": "S100",
+    "name": "Deepak Patel",
+    "semester": "Sem4",
+    "python": 95,
+    "java": 66,
+    "mongodb": 100,
+    "maths": 79,
+    "science": 97,
+    "marks": [
+      95,
+      66,
+      100,
+      79,
+      97
+    ]
+  }
+]

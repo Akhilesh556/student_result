@@ -1,0 +1,86 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Dashboard - Student Management</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link href="/assets/style.css" rel="stylesheet">
+
+
+</head>
+<body>
+  <div class="navbar">
+    <a href="/dashboard.html">Home</a>
+    <a href="/students.html">Students</a>
+    <a href="/analysis.html">Analysis</a>
+    <a style="float:right;" href="#" id="logoutBtn">Logout</a>
+  </div>
+
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center">
+      <div><h3 class="header-title">Dashboard</h3><p class="small-muted">Overview of class performance</p></div>
+      <div><button class="btn btn-secondary" id="btnRefresh">Refresh</button></div>
+    </div>
+
+    <div class="row g-3" style="margin-top:12px;">
+      <div class="col-md-3"><div class="card"><div>Total Students</div><div class="stat" id="total">--</div></div></div>
+      <div class="col-md-3"><div class="card"><div>Pass Rate</div><div class="stat" id="passrate">--</div></div></div>
+      <div class="col-md-3"><div class="card"><div>Topper</div><div class="stat" id="topper">--</div></div></div>
+      <div class="col-md-3"><div class="card"><div>Avg (All Subjects)</div><div class="stat" id="avg">--</div></div></div>
+    </div>
+
+    <div style="margin-top:18px;">
+      <h5>Quick Actions</h5>
+      <button class="btn btn-primary" onclick="window.location='/students.html'">View Students</button>
+      <button class="btn btn-primary" onclick="window.location='/analysis.html'">Analysis</button>
+    </div>
+  </div>
+
+<script>
+const token = localStorage.getItem("token");
+if (!token || token === "undefined" || token === "null") {
+  localStorage.removeItem("token");
+  window.location = "/"; // go to login
+}
+
+document.getElementById('logoutBtn').onclick = ()=>{ 
+  localStorage.removeItem('token'); 
+  window.location = "/dashboard.html"; 
+};
+
+async function loadStats(){
+  const res = await fetch('/api/reports/summary', {
+    headers: { Authorization: 'Bearer ' + token }
+  });
+
+  // If token expired/invalid → force logout
+  if (res.status === 401 || res.status === 403) {
+    localStorage.removeItem("token");
+    return window.location = "/";
+  }
+
+  if (!res.ok) {
+    console.error('Failed to load stats', res.status);
+    return;
+  }
+
+  const d = await res.json();
+  
+  document.getElementById('total').innerText = d.total || 0;
+  document.getElementById('passrate').innerText = ((d.passRate||0).toFixed(2)) + '%';
+  document.getElementById('topper').innerText = d.topper ? d.topper.name : '-';
+
+  const avg = d.avgPerSubject || [0,0,0,0,0];
+  const mean = Math.round((avg.reduce((a,b)=>a+b,0)/avg.length) *100)/100;
+  document.getElementById('avg').innerText = mean;
+}
+
+document.getElementById('btnRefresh').onclick = ()=> loadStats();
+loadStats();
+</script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,992 @@
+[
+  {
+    "student_id": "S002",
+    "name": "Vikram",
+    "semester": "",
+    "Python": 11,
+    "Java": 15,
+    "MongoDB": 24,
+    "Maths": 44,
+    "Science": 32
+  },
+  {
+    "student_id": "S003",
+    "name": "Rahul Bose",
+    "semester": "",
+    "Python": 65,
+    "Java": 44,
+    "MongoDB": 30,
+    "Maths": 60,
+    "Science": 83
+  },
+  {
+    "student_id": "S004",
+    "name": "Ritu Chopra",
+    "semester": "",
+    "Python": 67,
+    "Java": 59,
+    "MongoDB": 75,
+    "Maths": 59,
+    "Science": 60
+  },
+  {
+    "student_id": "S007",
+    "name": "Divya Chopra",
+    "semester": "",
+    "Python": 68,
+    "Java": 64,
+    "MongoDB": 33,
+    "Maths": 39,
+    "Science": 78
+  },
+  {
+    "student_id": "S009",
+    "name": "Vikram Chaudhary",
+    "semester": "",
+    "Python": 59,
+    "Java": 89,
+    "MongoDB": 89,
+    "Maths": 61,
+    "Science": 78
+  },
+  {
+    "student_id": "S010",
+    "name": "Anjali Kumar",
+    "semester": "",
+    "Python": 90,
+    "Java": 94,
+    "MongoDB": 45,
+    "Maths": 72,
+    "Science": 62
+  },
+  {
+    "student_id": "S011",
+    "name": "Sneha Iyer",
+    "semester": "",
+    "Python": 49,
+    "Java": 86,
+    "MongoDB": 66,
+    "Maths": 73,
+    "Science": 40
+  },
+  {
+    "student_id": "S012",
+    "name": "Aisha Malhotra",
+    "semester": "",
+    "Python": 86,
+    "Java": 89,
+    "MongoDB": 54,
+    "Maths": 70,
+    "Science": 79
+  },
+  {
+    "student_id": "S013",
+    "name": "Kiran Joshi",
+    "semester": "",
+    "Python": 92,
+    "Java": 85,
+    "MongoDB": 97,
+    "Maths": 95,
+    "Science": 79
+  },
+  {
+    "student_id": "S014",
+    "name": "Rahul Malhotra",
+    "semester": "",
+    "Python": 51,
+    "Java": 78,
+    "MongoDB": 36,
+    "Maths": 63,
+    "Science": 78
+  },
+  {
+    "student_id": "S015",
+    "name": "Rohit Joshi",
+    "semester": "",
+    "Python": 59,
+    "Java": 47,
+    "MongoDB": 30,
+    "Maths": 46,
+    "Science": 89
+  },
+  {
+    "student_id": "S016",
+    "name": "Deepak Saxena",
+    "semester": "",
+    "Python": 77,
+    "Java": 90,
+    "MongoDB": 80,
+    "Maths": 37,
+    "Science": 98
+  },
+  {
+    "student_id": "S017",
+    "name": "Anjali Singh",
+    "semester": "",
+    "Python": 100,
+    "Java": 47,
+    "MongoDB": 42,
+    "Maths": 80,
+    "Science": 81
+  },
+  {
+    "student_id": "S018",
+    "name": "Anjali Iyer",
+    "semester": "",
+    "Python": 39,
+    "Java": 32,
+    "MongoDB": 51,
+    "Maths": 93,
+    "Science": 46
+  },
+  {
+    "student_id": "S019",
+    "name": "Aisha Chaudhary",
+    "semester": "",
+    "Python": 71,
+    "Java": 48,
+    "MongoDB": 100,
+    "Maths": 84,
+    "Science": 52
+  },
+  {
+    "student_id": "S020",
+    "name": "Ritu Gupta",
+    "semester": "",
+    "Python": 86,
+    "Java": 47,
+    "MongoDB": 77,
+    "Maths": 39,
+    "Science": 70
+  },
+  {
+    "student_id": "S021",
+    "name": "Simran Reddy",
+    "semester": "",
+    "Python": 68,
+    "Java": 47,
+    "MongoDB": 86,
+    "Maths": 100,
+    "Science": 66
+  },
+  {
+    "student_id": "S022",
+    "name": "Akhilesh Agrawal",
+    "semester": "",
+    "Python": 92,
+    "Java": 83,
+    "MongoDB": 87,
+    "Maths": 58,
+    "Science": 51
+  },
+  {
+    "student_id": "S023",
+    "name": "Rahul Desai",
+    "semester": "",
+    "Python": 76,
+    "Java": 56,
+    "MongoDB": 60,
+    "Maths": 32,
+    "Science": 52
+  },
+  {
+    "student_id": "S024",
+    "name": "Rahul Iyer",
+    "semester": "",
+    "Python": 58,
+    "Java": 39,
+    "MongoDB": 68,
+    "Maths": 61,
+    "Science": 85
+  },
+  {
+    "student_id": "S025",
+    "name": "Amit Joshi",
+    "semester": "",
+    "Python": 96,
+    "Java": 71,
+    "MongoDB": 77,
+    "Maths": 57,
+    "Science": 97
+  },
+  {
+    "student_id": "S026",
+    "name": "Neha Singh",
+    "semester": "",
+    "Python": 32,
+    "Java": 79,
+    "MongoDB": 88,
+    "Maths": 94,
+    "Science": 99
+  },
+  {
+    "student_id": "S027",
+    "name": "Neha Malhotra",
+    "semester": "",
+    "Python": 68,
+    "Java": 72,
+    "MongoDB": 45,
+    "Maths": 57,
+    "Science": 78
+  },
+  {
+    "student_id": "S028",
+    "name": "Priya Chaudhary",
+    "semester": "",
+    "Python": 85,
+    "Java": 52,
+    "MongoDB": 84,
+    "Maths": 31,
+    "Science": 99
+  },
+  {
+    "student_id": "S029",
+    "name": "Vikram Khan",
+    "semester": "",
+    "Python": 70,
+    "Java": 87,
+    "MongoDB": 71,
+    "Maths": 89,
+    "Science": 91
+  },
+  {
+    "student_id": "S030",
+    "name": "Ritu Khan",
+    "semester": "",
+    "Python": 36,
+    "Java": 48,
+    "MongoDB": 42,
+    "Maths": 61,
+    "Science": 62
+  },
+  {
+    "student_id": "S031",
+    "name": "Vikram Patel",
+    "semester": "",
+    "Python": 76,
+    "Java": 47,
+    "MongoDB": 100,
+    "Maths": 63,
+    "Science": 35
+  },
+  {
+    "student_id": "S032",
+    "name": "Amit Verma",
+    "semester": "",
+    "Python": 64,
+    "Java": 82,
+    "MongoDB": 32,
+    "Maths": 55,
+    "Science": 89
+  },
+  {
+    "student_id": "S033",
+    "name": "Rohit Mehta",
+    "semester": "",
+    "Python": 65,
+    "Java": 41,
+    "MongoDB": 63,
+    "Maths": 61,
+    "Science": 77
+  },
+  {
+    "student_id": "S034",
+    "name": "Pooja Malhotra",
+    "semester": "",
+    "Python": 50,
+    "Java": 76,
+    "MongoDB": 87,
+    "Maths": 42,
+    "Science": 62
+  },
+  {
+    "student_id": "S035",
+    "name": "Rohit Chaudhary",
+    "semester": "",
+    "Python": 52,
+    "Java": 86,
+    "MongoDB": 75,
+    "Maths": 93,
+    "Science": 91
+  },
+  {
+    "student_id": "S036",
+    "name": "Aisha Malhotra",
+    "semester": "",
+    "Python": 71,
+    "Java": 90,
+    "MongoDB": 94,
+    "Maths": 37,
+    "Science": 67
+  },
+  {
+    "student_id": "S037",
+    "name": "Raj Desai",
+    "semester": "",
+    "Python": 60,
+    "Java": 98,
+    "MongoDB": 89,
+    "Maths": 96,
+    "Science": 64
+  },
+  {
+    "student_id": "S038",
+    "name": "Manish Bose",
+    "semester": "",
+    "Python": 66,
+    "Java": 99,
+    "MongoDB": 85,
+    "Maths": 63,
+    "Science": 59
+  },
+  {
+    "student_id": "S039",
+    "name": "Anjali Sharma",
+    "semester": "",
+    "Python": 91,
+    "Java": 93,
+    "MongoDB": 93,
+    "Maths": 89,
+    "Science": 80
+  },
+  {
+    "student_id": "S040",
+    "name": "Neha Agrawal",
+    "semester": "",
+    "Python": 40,
+    "Java": 72,
+    "MongoDB": 72,
+    "Maths": 57,
+    "Science": 97
+  },
+  {
+    "student_id": "S041",
+    "name": "Sneha Chopra",
+    "semester": "",
+    "Python": 45,
+    "Java": 79,
+    "MongoDB": 62,
+    "Maths": 36,
+    "Science": 74
+  },
+  {
+    "student_id": "S042",
+    "name": "Akhilesh Singh",
+    "semester": "",
+    "Python": 100,
+    "Java": 38,
+    "MongoDB": 72,
+    "Maths": 92,
+    "Science": 47
+  },
+  {
+    "student_id": "S043",
+    "name": "Deepak Bhandari",
+    "semester": "",
+    "Python": 30,
+    "Java": 71,
+    "MongoDB": 52,
+    "Maths": 76,
+    "Science": 43
+  },
+  {
+    "student_id": "S044",
+    "name": "Aisha Gupta",
+    "semester": "",
+    "Python": 96,
+    "Java": 60,
+    "MongoDB": 52,
+    "Maths": 63,
+    "Science": 31
+  },
+  {
+    "student_id": "S045",
+    "name": "Aisha Mehta",
+    "semester": "",
+    "Python": 50,
+    "Java": 59,
+    "MongoDB": 100,
+    "Maths": 90,
+    "Science": 99
+  },
+  {
+    "student_id": "S046",
+    "name": "Ritu Chaudhary",
+    "semester": "",
+    "Python": 45,
+    "Java": 94,
+    "MongoDB": 71,
+    "Maths": 66,
+    "Science": 69
+  },
+  {
+    "student_id": "S047",
+    "name": "Anjali Sharma",
+    "semester": "",
+    "Python": 44,
+    "Java": 72,
+    "MongoDB": 93,
+    "Maths": 75,
+    "Science": 72
+  },
+  {
+    "student_id": "S048",
+    "name": "Rohit Bhandari",
+    "semester": "",
+    "Python": 54,
+    "Java": 84,
+    "MongoDB": 51,
+    "Maths": 60,
+    "Science": 96
+  },
+  {
+    "student_id": "S049",
+    "name": "Akhilesh Malhotra",
+    "semester": "",
+    "Python": 69,
+    "Java": 59,
+    "MongoDB": 50,
+    "Maths": 32,
+    "Science": 36
+  },
+  {
+    "student_id": "S050",
+    "name": "Sneha Bose",
+    "semester": "",
+    "Python": 39,
+    "Java": 97,
+    "MongoDB": 45,
+    "Maths": 58,
+    "Science": 74
+  },
+  {
+    "student_id": "S051",
+    "name": "Deepak Chaudhary",
+    "semester": "",
+    "Python": 74,
+    "Java": 94,
+    "MongoDB": 52,
+    "Maths": 56,
+    "Science": 75
+  },
+  {
+    "student_id": "S052",
+    "name": "Anjali Chopra",
+    "semester": "",
+    "Python": 90,
+    "Java": 37,
+    "MongoDB": 86,
+    "Maths": 87,
+    "Science": 82
+  },
+  {
+    "student_id": "S053",
+    "name": "Kiran Joshi",
+    "semester": "",
+    "Python": 90,
+    "Java": 62,
+    "MongoDB": 72,
+    "Maths": 42,
+    "Science": 99
+  },
+  {
+    "student_id": "S054",
+    "name": "Kiran Nair",
+    "semester": "",
+    "Python": 54,
+    "Java": 55,
+    "MongoDB": 63,
+    "Maths": 45,
+    "Science": 48
+  },
+  {
+    "student_id": "S055",
+    "name": "Anjali Verma",
+    "semester": "",
+    "Python": 91,
+    "Java": 37,
+    "MongoDB": 74,
+    "Maths": 39,
+    "Science": 83
+  },
+  {
+    "student_id": "S056",
+    "name": "Amit Singh",
+    "semester": "",
+    "Python": 86,
+    "Java": 35,
+    "MongoDB": 56,
+    "Maths": 63,
+    "Science": 82
+  },
+  {
+    "student_id": "S057",
+    "name": "Rahul Desai",
+    "semester": "",
+    "Python": 73,
+    "Java": 82,
+    "MongoDB": 76,
+    "Maths": 67,
+    "Science": 97
+  },
+  {
+    "student_id": "S058",
+    "name": "Aisha Gupta",
+    "semester": "",
+    "Python": 57,
+    "Java": 44,
+    "MongoDB": 53,
+    "Maths": 48,
+    "Science": 47
+  },
+  {
+    "student_id": "S059",
+    "name": "Rahul Sharma",
+    "semester": "",
+    "Python": 86,
+    "Java": 90,
+    "MongoDB": 38,
+    "Maths": 52,
+    "Science": 86
+  },
+  {
+    "student_id": "S060",
+    "name": "Divya Saxena",
+    "semester": "",
+    "Python": 62,
+    "Java": 76,
+    "MongoDB": 82,
+    "Maths": 41,
+    "Science": 48
+  },
+  {
+    "student_id": "S061",
+    "name": "Neha Chaudhary",
+    "semester": "",
+    "Python": 76,
+    "Java": 74,
+    "MongoDB": 81,
+    "Maths": 81,
+    "Science": 70
+  },
+  {
+    "student_id": "S062",
+    "name": "Aisha Verma",
+    "semester": "",
+    "Python": 71,
+    "Java": 30,
+    "MongoDB": 89,
+    "Maths": 99,
+    "Science": 87
+  },
+  {
+    "student_id": "S063",
+    "name": "Simran Joshi",
+    "semester": "",
+    "Python": 48,
+    "Java": 96,
+    "MongoDB": 30,
+    "Maths": 51,
+    "Science": 38
+  },
+  {
+    "student_id": "S064",
+    "name": "Simran Desai",
+    "semester": "",
+    "Python": 60,
+    "Java": 35,
+    "MongoDB": 33,
+    "Maths": 84,
+    "Science": 77
+  },
+  {
+    "student_id": "S065",
+    "name": "Anjali Malhotra",
+    "semester": "",
+    "Python": 90,
+    "Java": 36,
+    "MongoDB": 60,
+    "Maths": 47,
+    "Science": 60
+  },
+  {
+    "student_id": "S066",
+    "name": "Karan Mehta",
+    "semester": "",
+    "Python": 71,
+    "Java": 72,
+    "MongoDB": 50,
+    "Maths": 82,
+    "Science": 71
+  },
+  {
+    "student_id": "S067",
+    "name": "Anjali Reddy",
+    "semester": "",
+    "Python": 69,
+    "Java": 88,
+    "MongoDB": 32,
+    "Maths": 36,
+    "Science": 69
+  },
+  {
+    "student_id": "S068",
+    "name": "Priya Nair",
+    "semester": "",
+    "Python": 77,
+    "Java": 88,
+    "MongoDB": 42,
+    "Maths": 51,
+    "Science": 90
+  },
+  {
+    "student_id": "S069",
+    "name": "Amit Iyer",
+    "semester": "",
+    "Python": 96,
+    "Java": 94,
+    "MongoDB": 95,
+    "Maths": 49,
+    "Science": 54
+  },
+  {
+    "student_id": "S070",
+    "name": "Divya Desai",
+    "semester": "",
+    "Python": 80,
+    "Java": 41,
+    "MongoDB": 58,
+    "Maths": 58,
+    "Science": 96
+  },
+  {
+    "student_id": "S071",
+    "name": "Rahul Nair",
+    "semester": "",
+    "Python": 42,
+    "Java": 94,
+    "MongoDB": 56,
+    "Maths": 38,
+    "Science": 76
+  },
+  {
+    "student_id": "S072",
+    "name": "Suman Kumar",
+    "semester": "",
+    "Python": 94,
+    "Java": 98,
+    "MongoDB": 84,
+    "Maths": 37,
+    "Science": 96
+  },
+  {
+    "student_id": "S073",
+    "name": "Karan Singh",
+    "semester": "",
+    "Python": 49,
+    "Java": 91,
+    "MongoDB": 61,
+    "Maths": 94,
+    "Science": 43
+  },
+  {
+    "student_id": "S074",
+    "name": "Neha Bhandari",
+    "semester": "",
+    "Python": 85,
+    "Java": 40,
+    "MongoDB": 52,
+    "Maths": 45,
+    "Science": 82
+  },
+  {
+    "student_id": "S075",
+    "name": "Suman Verma",
+    "semester": "",
+    "Python": 93,
+    "Java": 58,
+    "MongoDB": 86,
+    "Maths": 78,
+    "Science": 55
+  },
+  {
+    "student_id": "S076",
+    "name": "Rohit Sharma",
+    "semester": "",
+    "Python": 74,
+    "Java": 96,
+    "MongoDB": 83,
+    "Maths": 60,
+    "Science": 92
+  },
+  {
+    "student_id": "S077",
+    "name": "Rohit Chopra",
+    "semester": "",
+    "Python": 46,
+    "Java": 32,
+    "MongoDB": 31,
+    "Maths": 69,
+    "Science": 91
+  },
+  {
+    "student_id": "S078",
+    "name": "Akhilesh Mehta",
+    "semester": "",
+    "Python": 91,
+    "Java": 44,
+    "MongoDB": 60,
+    "Maths": 98,
+    "Science": 67
+  },
+  {
+    "student_id": "S079",
+    "name": "Anjali Iyer",
+    "semester": "",
+    "Python": 55,
+    "Java": 43,
+    "MongoDB": 67,
+    "Maths": 72,
+    "Science": 93
+  },
+  {
+    "student_id": "S080",
+    "name": "Simran Saxena",
+    "semester": "",
+    "Python": 41,
+    "Java": 33,
+    "MongoDB": 59,
+    "Maths": 95,
+    "Science": 53
+  },
+  {
+    "student_id": "S081",
+    "name": "Aisha Bose",
+    "semester": "",
+    "Python": 41,
+    "Java": 34,
+    "MongoDB": 65,
+    "Maths": 68,
+    "Science": 70
+  },
+  {
+    "student_id": "S082",
+    "name": "Manish Bhandari",
+    "semester": "",
+    "Python": 87,
+    "Java": 41,
+    "MongoDB": 54,
+    "Maths": 93,
+    "Science": 90
+  },
+  {
+    "student_id": "S083",
+    "name": "Priya Nair",
+    "semester": "",
+    "Python": 87,
+    "Java": 59,
+    "MongoDB": 85,
+    "Maths": 89,
+    "Science": 70
+  },
+  {
+    "student_id": "S084",
+    "name": "Neha Malhotra",
+    "semester": "",
+    "Python": 68,
+    "Java": 56,
+    "MongoDB": 91,
+    "Maths": 39,
+    "Science": 86
+  },
+  {
+    "student_id": "S085",
+    "name": "Karan Desai",
+    "semester": "",
+    "Python": 95,
+    "Java": 70,
+    "MongoDB": 87,
+    "Maths": 63,
+    "Science": 31
+  },
+  {
+    "student_id": "S086",
+    "name": "Sneha Gupta",
+    "semester": "",
+    "Python": 78,
+    "Java": 71,
+    "MongoDB": 99,
+    "Maths": 40,
+    "Science": 54
+  },
+  {
+    "student_id": "S087",
+    "name": "Karan Agrawal",
+    "semester": "",
+    "Python": 91,
+    "Java": 89,
+    "MongoDB": 81,
+    "Maths": 55,
+    "Science": 92
+  },
+  {
+    "student_id": "S088",
+    "name": "Manish Saxena",
+    "semester": "",
+    "Python": 96,
+    "Java": 86,
+    "MongoDB": 88,
+    "Maths": 49,
+    "Science": 51
+  },
+  {
+    "student_id": "S089",
+    "name": "Kiran Nair",
+    "semester": "",
+    "Python": 50,
+    "Java": 75,
+    "MongoDB": 68,
+    "Maths": 76,
+    "Science": 44
+  },
+  {
+    "student_id": "S090",
+    "name": "Raj Reddy",
+    "semester": "",
+    "Python": 83,
+    "Java": 35,
+    "MongoDB": 90,
+    "Maths": 33,
+    "Science": 49
+  },
+  {
+    "student_id": "S091",
+    "name": "Kiran Bose",
+    "semester": "",
+    "Python": 71,
+    "Java": 32,
+    "MongoDB": 49,
+    "Maths": 76,
+    "Science": 51
+  },
+  {
+    "student_id": "S092",
+    "name": "Akhilesh Mehta",
+    "semester": "",
+    "Python": 98,
+    "Java": 84,
+    "MongoDB": 38,
+    "Maths": 45,
+    "Science": 41
+  },
+  {
+    "student_id": "S093",
+    "name": "Aisha Nair",
+    "semester": "",
+    "Python": 47,
+    "Java": 46,
+    "MongoDB": 58,
+    "Maths": 34,
+    "Science": 45
+  },
+  {
+    "student_id": "S094",
+    "name": "Neha Desai",
+    "semester": "",
+    "Python": 40,
+    "Java": 75,
+    "MongoDB": 33,
+    "Maths": 46,
+    "Science": 64
+  },
+  {
+    "student_id": "S095",
+    "name": "Kiran Chaudhary",
+    "semester": "",
+    "Python": 38,
+    "Java": 93,
+    "MongoDB": 67,
+    "Maths": 76,
+    "Science": 93
+  },
+  {
+    "student_id": "S096",
+    "name": "Manish Nair",
+    "semester": "",
+    "Python": 36,
+    "Java": 96,
+    "MongoDB": 41,
+    "Maths": 78,
+    "Science": 66
+  },
+  {
+    "student_id": "S097",
+    "name": "Vikram Verma",
+    "semester": "",
+    "Python": 87,
+    "Java": 54,
+    "MongoDB": 50,
+    "Maths": 78,
+    "Science": 100
+  },
+  {
+    "student_id": "S098",
+    "name": "Raj Nair",
+    "semester": "",
+    "Python": 47,
+    "Java": 99,
+    "MongoDB": 53,
+    "Maths": 39,
+    "Science": 53
+  },
+  {
+    "student_id": "S099",
+    "name": "Amit Saxena",
+    "semester": "",
+    "Python": 71,
+    "Java": 77,
+    "MongoDB": 80,
+    "Maths": 95,
+    "Science": 59
+  },
+  {
+    "student_id": "S100",
+    "name": "Deepak Patel",
+    "semester": "",
+    "Python": 95,
+    "Java": 66,
+    "MongoDB": 100,
+    "Maths": 79,
+    "Science": 97
+  },
+  {
+    "student_id": "S111",
+    "name": "aryan ",
+    "semester": "",
+    "Python": 24,
+    "Java": 22,
+    "MongoDB": 26,
+    "Maths": 44,
+    "Science": 36
+  },
+  {
+    "student_id": "S112",
+    "name": "kenil",
+    "semester": "",
+    "Python": 23,
+    "Java": 14,
+    "MongoDB": 45,
+    "Maths": 26,
+    "Science": 33
+  },
+  {
+    "student_id": "S113",
+    "name": "adi",
+    "semester": "",
+    "Python": 24,
+    "Java": 25,
+    "MongoDB": 35,
+    "Maths": 46,
+    "Science": 36
+  }
+]

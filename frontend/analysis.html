@@ -1,0 +1,148 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Analysis - Student Management</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="navbar">
+    <a href="/dashboard.html">Home</a>
+    <a href="/students.html">Students</a>
+    <a href="/analysis.html">Analysis</a>
+    <a style="float:right;" href="#" id="logoutBtn">Logout</a>
+  </div>
+
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center">
+      <div><h3 class="header-title">Class Analysis</h3><p class="small-muted">Subject-wise performance and summary</p></div>
+      <div><button class="btn btn-secondary" id="btnRefresh">Refresh</button></div>
+    </div>
+
+    <div class="card" style="margin-top:12px;">
+      <div id="summary"></div>
+      <div style="margin-top:12px;">
+        <button class="btn btn-primary" id="barBtn">Bar Chart</button>
+        <button class="btn btn-primary" id="pieBtn">Pie Chart</button>
+      </div>
+      <canvas id="chart" width="800" height="350" style="margin-top:12px;"></canvas>
+    </div>
+  </div>
+
+  <!-- <div class="container">
+    <div class="d-flex justify-content-between align-items-center">
+      <div><h3 class="header-title">Class Analysis</h3><p class="small-muted">Subject-wise performance and summary</p></div>
+      <div><button class="btn btn-secondary" id="btnRefresh">Refresh</button></div>
+    </div>
+
+    <h3>Data Science Summary</h3>
+
+    <p>Total Students: <span id="totalStudents"></span></p>
+    <p>Average Percentage: <span id="avgPercentage"></span></p>
+    <p>Topper: <span id="topper"></span></p>
+
+    <h4>Subject Average Chart</h4>
+<img id="subjectChart" style="width:600px; margin-bottom:20px;">
+
+
+    <div class="card" style="margin-top:12px;">
+      ...
+    </div>
+</div> -->
+
+
+<script>
+const token = localStorage.getItem('token');
+if(!token) {
+  localStorage.removeItem('token');
+  window.location='/';
+}
+document.getElementById('logoutBtn').onclick = ()=>{ localStorage.removeItem('token'); window.location='/'; };
+
+let chartInstance = null;
+async function loadAnalysis(type='bar'){
+  const res = await fetch('/api/reports/summary', {headers:{Authorization:'Bearer '+token}});
+
+  if (res.status === 401 || res.status === 403) {
+    localStorage.removeItem('token');
+    return window.location = '/';
+  }
+
+  if (!res.ok) {
+    document.getElementById('summary').innerText = 'Failed to load summary';
+    return;
+  }
+
+  const d = await res.json();
+  document.getElementById('summary').innerHTML = `<b>Total:</b> ${d.total} &nbsp; | &nbsp; <b>Pass Rate:</b> ${(d.passRate||0).toFixed(2)}% &nbsp; | &nbsp; <b>Topper:</b> ${d.topper?d.topper.name:'-'}`;
+
+  const labels = ['Python','Java','MongoDB','Maths','Science'];
+  const data = d.avgPerSubject && d.avgPerSubject.length ? d.avgPerSubject : [0,0,0,0,0];
+  const ctx = document.getElementById('chart').getContext('2d');
+  if(chartInstance) chartInstance.destroy();
+  if(type==='bar'){
+    chartInstance = new Chart(ctx, {type:'bar', data:{labels, datasets:[{label:'Average Marks', data, backgroundColor:'rgba(14,165,233,0.5)', borderColor:'rgba(3,105,161,0.8)', borderWidth:1}]}, options:{responsive:true, scales:{y:{beginAtZero:true, max:100}}}});
+  }else{
+    chartInstance = new Chart(ctx, {type:'pie', data:{labels, datasets:[{data, backgroundColor:['#60a5fa','#34d399','#f59e0b','#f97316','#60a5fa']}]}, options:{responsive:true}});
+  }
+}
+
+document.getElementById('btnRefresh').onclick = ()=> loadAnalysis();
+document.getElementById('barBtn').onclick = ()=> loadAnalysis('bar');
+document.getElementById('pieBtn').onclick = ()=> loadAnalysis('pie');
+loadAnalysis('bar');
+
+async function loadDS() {
+  const res = await fetch("/api/ds-analysis");
+  const data = await res.json();
+
+  document.getElementById("totalStudents").innerText = data.total_students;
+  document.getElementById("avgPercentage").innerText = data.average_percentage.toFixed(2);
+  document.getElementById("topper").innerText = data.topper;
+
+  document.getElementById("subjectChart").src = "/python/subject_avg.png";
+}
+
+loadDS();
+
+</script>
+
+<!-- <script>
+async function loadDS() {
+    try {
+        const res = await fetch("/api/run-ds-analysis");
+        const data = await res.json();
+
+        if (data.error) {
+            console.error("DS Error:", data.error);
+            return;
+        }
+
+        // Update dashboard text
+        document.getElementById("totalStudents").innerText = data.total_students;
+        document.getElementById("avgPercentage").innerText = data.average_percentage.toFixed(2);
+        document.getElementById("passRate").innerText = data.pass_rate.toFixed(2);
+        document.getElementById("topperName").innerText = data.topper;
+
+        // Update PNG chart
+        const chartImg = document.getElementById("subjectChart");
+        if (chartImg) {
+            chartImg.src = "/python/subject_avg.png?" + Date.now();  // force refresh
+        }
+    }
+    catch (err) {
+        console.error("DS load failed:", err);
+    }
+}
+
+// Auto-run when page loads
+window.onload = loadDS;
+</script>
+
+ -->
+
+</body>
+</html>
